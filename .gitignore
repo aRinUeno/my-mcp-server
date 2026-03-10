@@ -1,0 +1,10 @@
+# common
+node_modules/
+cert/
+.p12
+
+# ts
+servers/*/build/*
+
+# python
+__pycache__/
